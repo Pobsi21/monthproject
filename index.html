@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Love Letter</title>
+    <meta name="description" content="A special digital love letter" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Unlock Screen -->
+    <div id="unlock-screen" class="screen active">
+        <div class="container">
+            <div class="gift-container">
+                <!-- Bow -->
+                <div class="bow">
+                    <div class="bow-left"></div>
+                    <div class="bow-right"></div>
+                    <div class="bow-center"></div>
+                </div>
+
+                <div class="gift-content">
+                    <h2>Unlock your</h2>
+                    <h2 class="special-text">special gift</h2>
+
+                    <!-- PIN Display -->
+                    <div class="pin-display">
+                        <div class="pin-digit" id="pin-0"></div>
+                        <div class="pin-digit" id="pin-1"></div>
+                        <div class="pin-digit" id="pin-2"></div>
+                        <div class="pin-digit" id="pin-3"></div>
+                    </div>
+
+                    <!-- Number Pad -->
+                    <div class="number-pad">
+                        <button class="number-btn" data-number="1">
+                            <div class="heart-icon">♥</div>
+                            <span>1</span>
+                        </button>
+                        <button class="number-btn" data-number="2">
+                            <div class="heart-icon">♥</div>
+                            <span>2</span>
+                        </button>
+                        <button class="number-btn" data-number="3">
+                            <div class="heart-icon">♥</div>
+                            <span>3</span>
+                        </button>
+                        <button class="number-btn" data-number="4">
+                            <div class="heart-icon">♥</div>
+                            <span>4</span>
+                        </button>
+                        <button class="number-btn" data-number="5">
+                            <div class="heart-icon">♥</div>
+                            <span>5</span>
+                        </button>
+                        <button class="number-btn" data-number="6">
+                            <div class="heart-icon">♥</div>
+                            <span>6</span>
+                        </button>
+                        <button class="number-btn" data-number="7">
+                            <div class="heart-icon">♥</div>
+                            <span>7</span>
+                        </button>
+                        <button class="number-btn" data-number="8">
+                            <div class="heart-icon">♥</div>
+                            <span>8</span>
+                        </button>
+                        <button class="number-btn" data-number="9">
+                            <div class="heart-icon">♥</div>
+                            <span>9</span>
+                        </button>
+                    </div>
+
+                    <div class="bottom-controls">
+                        <button class="number-btn" data-number="0">
+                            <div class="heart-icon">♥</div>
+                            <span>0</span>
+                        </button>
+                        <button class="clear-btn" id="clear-pin">Clear</button>
+                    </div>
+
+                    <p class="unlock-hint">Enter the special code to unlock your gift 💝</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Screen -->
+    <div id="success-screen" class="screen">
+        <div class="container success-content">
+            <div class="success-heart">♥</div>
+            <h2>Unlocked! 🎁</h2>
+            <p>Your special gift is revealed!</p>
+        </div>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="main-menu" class="screen">
+        <div class="container">
+            <!-- Header -->
+            <div class="header">
+                <div class="main-heart">♥</div>
+                <h1>Digital Love Letter</h1>
+                <p>For someone special ✨</p>
+            </div>
+
+            <!-- Navigation Cards -->
+            <div class="nav-cards">
+                <div class="nav-card" data-section="photos">
+                    <div class="card-content">
+                        <div class="card-icon">📷</div>
+                        <div class="card-text">
+                            <h3>My Favaorite picture of you</h3>
+                            <p>My treasue pictures</p>
+                        </div>
+                    </div>
+                    <div class="card-heart">♥</div>
+                </div>
+
+                <div class="nav-card" data-section="music">
+                    <div class="card-content">
+                        <div class="card-icon">🎵</div>
+                        <div class="card-text">
+                            <h3>Your Favaorite Songs</h3>
+                            <p>Song that remind me of you</p>
+                        </div>
+                    </div>
+                    <div class="card-heart">♥</div>
+                </div>
+
+                <div class="nav-card" data-section="message">
+                    <div class="card-content">
+                        <div class="card-icon">💌</div>
+                        <div class="card-text">
+                            <h3>Love Letter</h3>
+                            <p>Words from my heart</p>
+                        </div>
+                    </div>
+                    <div class="card-heart">♥</div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>Made with love just for you 💕</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Photos Section -->
+<div id="photos-section" class="screen">
+    <div class="container">
+        <div class="section-header">
+            <button class="back-btn" data-back="main-menu">←</button>
+            <h1>My Favorite Pictures of you</h1>
+        </div>
+
+        <!-- Decorative elements -->
+        <div class="decorative-bars">
+            <div class="bars-left">
+                <div class="bar bar-1"></div>
+                <div class="bar bar-2"></div>
+                <div class="bar bar-3"></div>
+            </div>
+            <div class="dec-heart">♥</div>
+            <div class="bars-right">
+                <div class="bar bar-1"></div>
+                <div class="bar bar-2"></div>
+                <div class="bar bar-3"></div>
+            </div>
+        </div>
+
+        <!-- Photo Gallery -->
+        <div class="photo-gallery">
+            <!-- Landscape Photo 1 -->
+            <div class="photo-card rotate-2">
+                <div class="photo-img landscape-img">
+                    <img src="Picture_that_you_look_so_confident.jpg" alt="Our first trip" class="rounded-lg shadow-lg" />
+                </div>
+                <p>Picture that you look so beautiful </p>
+            </div>
+
+            <!-- Landscape Photo 2 -->
+            <div class="photo-card rotate-minus-1">
+                <div class="photo-img landscape-img">
+                    <img src="Picture_that_you_look_so_beautiful.jpg" alt="Sunset walk" class="rounded-lg shadow-lg" />
+                </div>
+                <p>Picture that you look so confident </p>
+            </div>
+
+            <!-- Portrait Photo 1 -->
+            <div class="photo-card rotate-1">
+                <div class="photo-img portrait-img">
+                    <img src="Picture_that_i_think_you_so_cute.jpg" alt="Laughing together" class="rounded-lg shadow-lg" />
+                </div>
+                <p>Picture that i think you so cute</p>
+            </div>
+
+            <!-- Portrait Photo 2 -->
+            <div class="photo-card rotate-minus-2">
+                <div class="photo-img portrait-img">
+                    <img src="Picture_that_for_me_youre_hot.jpg" alt="Movie night" class="rounded-lg shadow-lg" />
+                </div>
+                <p>Picture that for me youre hot</p>
+            </div>
+
+            <!-- Portrait Photo 3 -->
+            <div class="photo-card rotate-3">
+                <div class="photo-img portrait-img">
+                    <img src="My_favorite_picture_of_you.jpg" alt="Cafe dates" class="rounded-lg shadow-lg" />
+                </div>
+                <p>My favorite picture of you</p>
+            </div>
+
+            <!-- Portrait Photo 4 -->
+            <div class="photo-card rotate-minus-1">
+                <div class="photo-img portrait-img">
+                    <img src="My_favorite_capture_picture_of_you.jpg" alt="Sweet moments" class="rounded-lg shadow-lg" />
+                </div>
+                <p>My favorite capture picture of you</p>
+            </div>
+
+            <!-- Floating hearts -->
+            <div class="floating-heart heart-1">♥</div>
+            <div class="floating-heart heart-2">♥</div>
+            <div class="floating-heart heart-3">♥</div>
+
+            <!-- Floral decoration -->
+            <div class="floral-decoration">
+                <div class="flower-1"></div>
+                <div class="stem"></div>
+                <div class="flower-2"></div>
+            </div>
+        </div>
+
+        <div class="section-footer">
+            <p>My Favorite Pitures of You 📸</p>
+        </div>
+    </div>
+</div>
+
+
+<!-- Music Section -->
+<div id="music-section" class="screen">
+  <div class="container">
+    <div class="section-header">
+      <button class="back-btn" data-back="main-menu">←</button>
+      <h1>🎵 Music</h1>
+    </div>
+
+    <div class="music-notes">
+      <div class="note note-1">♪</div>
+      <div class="note note-2">♫</div>
+      <div class="note note-3">♪</div>
+      <div class="note note-4">♬</div>
+    </div>
+
+    <!-- Embed YouTube Video -->
+    <div class="album-art">
+      <div class="album-img">
+        <iframe id="blue-video" width="100%" height="100%" src="https://www.youtube.com/embed/IpFX2vq8HKw?autoplay=1&mute=0" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <div class="blue-hearts-container"></div>
+      </div>
+    </div>
+
+    <div class="music-player">
+      <div class="player-header">
+        <h3>Blue — Yung Kai</h3>
+        <div class="player-heart">♥</div>
+      </div>
+      <div class="song-info">
+        <p class="song-title">Blue</p>
+        <p class="song-subtitle">Yung Kai</p>
+      </div>
+    </div>
+
+    <div class="section-footer">
+      <p>Song reminds me of you 🎵</p>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Message Section -->
+    <div id="message-section" class="screen">
+        <div class="container">
+            <div class="section-header">
+                <button class="back-btn" data-back="main-menu">←</button>
+                <h1>A Message for you</h1>
+            </div>
+
+            <!-- Decorative Bows -->
+            <div class="message-bows">
+                <div class="message-bow">
+                    <div class="bow-part bow-left-part"></div>
+                    <div class="bow-part bow-right-part"></div>
+                </div>
+                <div class="message-bow">
+                    <div class="bow-part bow-left-part"></div>
+                    <div class="bow-part bow-right-part"></div>
+                </div>
+            </div>
+
+            <!-- Letter -->
+            <div class="love-letter">
+                <!-- Letter Header -->
+                <div class="letter-header">
+                    <div class="letter-decoration"></div>
+                    <h2>Happy Monthsarry Babi</h2>
+                </div>
+
+                <!-- Letter Content -->
+                <div class="letter-content">
+                    <div class="letter-greeting">
+                        <p><strong>Dear Babi,</strong></p>
+                    </div>
+                    
+                    <div class="letter-body">
+                        <p>I wanted to take a moment to tell you how much you mean to me. Every day with you feels like a beautiful adventure, and I'm so grateful to have you in my life.</p>
+                        
+                        <p>Your smile lights up my world, and your laughter is my favorite sound. Thank you for being the amazing person you are and for bringing so much joy into my life.</p>
+                        
+                        <p>I love how we can be completely ourselves when we're together, and how you make even the ordinary moments feel extraordinary.</p>
+                        
+                        <p><strong>You are truly special, and I'm so lucky to know you.</strong></p>
+                    </div>
+
+                    <div class="letter-signature">
+                        <p>With all my love, Piggy Frog</p>
+                        <p class="signature-heart">❤️</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Envelope -->
+            <div class="envelope">
+                <div class="envelope-shape">
+                    <div class="envelope-border"></div>
+                    <div class="envelope-heart">♥</div>
+                </div>
+            </div>
+
+            <div class="section-footer">
+                <p>Words from my heart to yours 💌</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
